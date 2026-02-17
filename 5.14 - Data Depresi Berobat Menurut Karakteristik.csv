@@ -1,0 +1,38 @@
+Karakteristik,Depresi Yang Berobat (%),95% CI (%),N Tertimbang
+Kelompok Umur,,,
+15-24,"10,4","7,7-14,0",2.572
+25-34,"11,7","9,0-15,0",1.724
+35-44,"13,8","10,9-17,2",1.24
+45-54,"12,3","9,5-15,7",1.226
+55-64,"17,7","13,9-22,2",962
+65-74,"15,4","11,2-20,7",676
+75+,"14,3","8,8-22,3",281
+Jenis Kelamin,,,
+Laki-laki,"12,5","10,6-14,6",3.161
+Perempuan,"12,9","11,1-14,9",5.519
+Pendidikan,,,
+Tidak/belum pernah sekolah,"18,0","12,5-25,3",404
+Tidak tamat SD/MI,"12,6","9,0-17,3",601
+Tamat SD/MI,"14,7","11,7-18,3",2.473
+Tamat SLTP/MTs,"10,4","8,3-13,0",2.024
+Tamat SLTA/MA,"11,4","9,4-13,8",2.725
+Tamat D1/D2/D3/PT,"15,5","10,3-22,7",454
+Pekerjaan,,,
+Tidak bekerja,"14,7","12,5-17,3",3.805
+Sekolah,"9,3","6,4-13,2",1.176
+PNS/TNI/POLRI/BUMN/BUMD,"11,4","5,9-20,8",49*
+Pegawai swasta,"10,8","7,0-16,3",714
+Wiraswasta,"8,6","6,0-12,1",955
+Petani/buruh tani,"14,6","11,0-19,1",722
+Nelayan,"13,5","4,2-35,4",38*
+Buruh/sopir/pembantu ruta,"13,4","9,4-18,7",816
+Lainnya,"12,6","7,8-19,7",404
+Tempat tinggal,,,
+Perkotaan,"11,7","10,3-13,3",6.289
+Perdesaan,"15,3","12,2-19,0",2.392
+Status ekonomi,,,
+Terbawah,"12,6","9,8-16,1",1.479
+Menengah bawah,"15,3","12,4-18,7",1.542
+Menengah,"12,2","9,8-15,1",1.784
+Menengah atas,"11,6","8,4-15,8",2.077
+Teratas,"12,4","9,6-15,9",1.798
